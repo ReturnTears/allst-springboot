@@ -9,6 +9,9 @@ import java.util.List;
 import java.util.function.Consumer;
 
 /**
+ * java.util.function.Consumer<T>接口定义了一个名叫accept的抽象方法，它
+ * 接受泛型T的对象，没有返回（void）。你如果需要访问类型T的对象，并对其执行某
+ * 些操作，就可以使用这个接口。
  * Consumer（消费者）的业务价值：<b>把「对每个元素做什么」参数化，让遍历骨架只写一次</b>。
  * <p>
  * 三个真实场景：

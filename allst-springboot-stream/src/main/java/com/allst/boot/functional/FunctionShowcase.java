@@ -11,6 +11,9 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 /**
+ * java.util.function.Function<T, R>接口定义了一个叫作apply的抽象方
+ * 法，它接受泛型T的对象，并返回一个泛型R的对象。如果你需要定义一个Lambda，将
+ * 输入对象的信息映射到输出，就可以使用这个接口。
  * Function（转换）的业务价值：<b>用 compose / andThen 把转换步骤拼成管道，并复用同一套步骤</b>。
  * <p>
  * 你已经在用 {@code map}，但可能没用到这三个进阶点：

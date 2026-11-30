@@ -12,6 +12,8 @@ import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
 /**
+ * java.util.function.Predicate<T>接口定义了一个名叫test的抽象方法，它
+ * 接受泛型T对象，并返回一个boolean。
  * Predicate（判断）的业务价值：<b>把筛选条件变成可组合、可复用、可配置的值</b>。
  * <p>
  * 传统写法是 {@code if (a && b && c)} 堆在循环里，新增条件就得改方法（违反开闭原则）。

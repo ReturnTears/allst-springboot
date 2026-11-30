@@ -37,6 +37,9 @@ public class SupplierShowcase {
      * 这就是 Stream 里 {@code Optional.or(Supplier)} 的实战形态（Java 9+）。
      *
      * @param sources 按优先级排列的数据源，如 本地缓存 → Redis → 数据库
+     * <p>
+     * 注解SafeVarargs 的作用是告诉编译器：该方法或构造函数对其可变参数（varargs）不会执行不安全操作，
+     *                从而抑制泛型可变参数带来的 unchecked 警告。它只能用于 static、final 方法或构造函数。
      */
     @SafeVarargs
     public final List<Order> firstNonEmpty(Supplier<List<Order>>... sources) {
