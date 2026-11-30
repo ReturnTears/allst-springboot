@@ -57,6 +57,14 @@
             <artifactId>docx4j-core</artifactId>
             <version>11.5.2</version>
         </dependency>
+        <!-- docx4j 11.5.2 使用 jakarta.xml.bind 命名空间，必须显式引 4.x API；
+             否则会被传递依赖里的 jakarta.xml.bind-api 2.3.3（javax 命名空间）覆盖，
+             导致编译期报「无法访问 jakarta.xml.bind.JAXBException」 -->
+        <dependency>
+            <groupId>jakarta.xml.bind</groupId>
+            <artifactId>jakarta.xml.bind-api</artifactId>
+            <version>4.0.2</version>
+        </dependency>
         <dependency>
             <groupId>org.glassfish.jaxb</groupId>
             <artifactId>jaxb-runtime</artifactId>
@@ -123,6 +131,20 @@
             <groupId>org.apache.pdfbox</groupId>
             <artifactId>pdfbox</artifactId>
             <version>3.0.8</version>
+        </dependency>
+        <!-- ⚠️ POI 5.2.5 会传递带入 fontbox 2.0.30，与 PDFBox 3.x 不兼容
+             （运行期报 NoClassDefFoundError: GsubWorkerFactory / NoSuchMethodError: TTFParser.parse）。
+             必须显式声明 3.0.8 覆盖它。 -->
+        <dependency>
+            <groupId>org.apache.pdfbox</groupId>
+            <artifactId>fontbox</artifactId>
+            <version>3.0.8</version>
+        </dependency>
+        <!-- JAXB API 4.x 需要 jakarta.activation 2.x（传递依赖里的 1.2.2 是 javax 命名空间） -->
+        <dependency>
+            <groupId>jakarta.activation</groupId>
+            <artifactId>jakarta.activation-api</artifactId>
+            <version>2.1.3</version>
         </dependency>
 
         <!-- OpenPDF：PDF 读写一体（iText 4 分支）。
