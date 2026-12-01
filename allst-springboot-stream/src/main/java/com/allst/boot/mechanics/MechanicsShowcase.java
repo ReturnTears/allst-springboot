@@ -8,6 +8,7 @@ import java.math.BigDecimal;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
+import java.util.function.Supplier;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -93,11 +94,11 @@ public class MechanicsShowcase {
     /**
      * 流是一次性的：同一个 Stream 对象不能消费两次，否则抛 IllegalStateException。
      * <p>
-     * 正确做法是<b>每次从集合重新创建流</b>，或者用 Supplier&lt;Stream&gt; 传递「造流的方法」
+     * 正确做法是<b>每次从集合重新创建流</b>，或者用 Supplier<Stream> 传递「造流的方法」
      * 而不是流本身。这也是 Supplier 的一个真实用途。
      */
     public long countTwiceCorrectly(List<Order> orders) {
-        java.util.function.Supplier<Stream<Order>> streamSupplier = () -> orders.stream().filter(Order::isPaid);
+        Supplier<Stream<Order>> streamSupplier = () -> orders.stream().filter(Order::isPaid);
         long paid = streamSupplier.get().count();
         long paidAgain = streamSupplier.get().count();
         return paid + paidAgain;
@@ -136,7 +137,7 @@ public class MechanicsShowcase {
      * {@code orElseGet(() -> expensive())} 只在为空时执行。
      * 这是 Supplier 在 Optional 上的核心价值。
      */
-    public String firstCityOrDefault(List<Order> orders, java.util.function.Supplier<String> fallback) {
+    public String firstCityOrDefault(List<Order> orders, Supplier<String> fallback) {
         return orders.stream()
                 .map(Order::getCity)
                 .findFirst()

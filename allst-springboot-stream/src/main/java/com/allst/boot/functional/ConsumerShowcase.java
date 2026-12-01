@@ -81,7 +81,7 @@ public class ConsumerShowcase {
      * 副作用管道：把多个动作按顺序作用于每个元素，并收集成功项。
      * <p>
      * 业务场景：批量导入订单，每条要「校验 → 落库 → 发通知」。
-     * 用 List&lt;Consumer&gt; 编排后，新增一步只是往列表里加一个 lambda，不改遍历代码（开闭原则）。
+     * 用 List<Consumer> 编排后，新增一步只是往列表里加一个 lambda，不改遍历代码（开闭原则）。
      */
     public List<Order> pipeline(List<Order> orders, List<Consumer<Order>> actions) {
         List<Order> succeeded = new ArrayList<>();
