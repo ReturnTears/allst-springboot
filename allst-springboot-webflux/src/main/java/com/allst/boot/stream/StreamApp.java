@@ -16,7 +16,7 @@ public class StreamApp {
     }
 
     private static void countCn() throws IOException {
-        String contents = Files.readString(Path.of("E:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux\\src\\main\\resources\\poem.txt"), StandardCharsets.UTF_8);
+        String contents = Files.readString(Path.of("D:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux\\src\\main\\resources\\poem.txt"), StandardCharsets.UTF_8);
         long count = 0;
         count += countChineseCharacters(contents);
         System.out.println(count);
@@ -38,13 +38,13 @@ public class StreamApp {
     }
 
     private static void countEn() throws IOException {
-        String contents = Files.readString(Path.of("E:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux\\src\\main\\resources\\words.txt"), StandardCharsets.UTF_8);
+        String contents = Files.readString(Path.of("D:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux\\src\\main\\resources\\words.txt"), StandardCharsets.UTF_8);
         List<String> words = List.of(contents.split(" "));
         long count = words.stream().filter(word -> word.matches("[a-zA-Z]+")).count();
         System.out.println(count);
     }
 
     protected static String getContents() throws IOException {
-        return Files.readString(Path.of("E:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux\\src\\main\\resources\\words.txt"), StandardCharsets.UTF_8);
+        return Files.readString(Path.of("D:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux\\src\\main\\resources\\words.txt"), StandardCharsets.UTF_8);
     }
 }

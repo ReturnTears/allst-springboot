@@ -111,7 +111,7 @@ public class StreamCreated {
      * 静态方法Files.lines可以返回一个包含文件中所有行的Stream
      */
     private static void createStreamFromFile() throws IOException {
-        String path = "E:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux";
+        String path = "D:\\Idea2020Projects\\allst-springboot\\allst-springboot-webflux";
         try (Stream<String> stream = Files.lines(Paths.get(path))) {
             stream.forEach(System.out::println);
         }
