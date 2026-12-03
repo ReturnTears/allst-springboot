@@ -1,6 +1,7 @@
 package com.allst.springboot.config;
 
 import com.allst.springboot.security.method.DomainPermissionEvaluator;
+import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.access.expression.method.DefaultMethodSecurityExpressionHandler;
@@ -25,9 +26,11 @@ import org.springframework.security.web.access.expression.DefaultWebSecurityExpr
 public class MethodSecurityConfig extends GlobalMethodSecurityConfiguration {
 
     private final DomainPermissionEvaluator permissionEvaluator;
+    private final ApplicationContext applicationContext;
 
-    public MethodSecurityConfig(DomainPermissionEvaluator permissionEvaluator) {
+    public MethodSecurityConfig(DomainPermissionEvaluator permissionEvaluator, ApplicationContext applicationContext) {
         this.permissionEvaluator = permissionEvaluator;
+        this.applicationContext = applicationContext;
     }
 
     /**
@@ -58,6 +61,9 @@ public class MethodSecurityConfig extends GlobalMethodSecurityConfiguration {
         DefaultMethodSecurityExpressionHandler handler = new DefaultMethodSecurityExpressionHandler();
         handler.setRoleHierarchy(roleHierarchy());
         handler.setPermissionEvaluator(permissionEvaluator);
+        // ABAC 集成补充：注入 ApplicationContext 后，处理器内部会注册 BeanFactoryResolver，
+        // 表达式里的 @abac 才能找到 AbacService。对既有表达式无影响。见 docs/11-abac-integration.md。
+        handler.setApplicationContext(applicationContext);
         return handler;
     }
 }

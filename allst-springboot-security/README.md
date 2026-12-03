@@ -18,6 +18,18 @@
 
 索引也可以从 [docs/README.md](docs/README.md) 进入。
 
+## 权限模型集成（RBAC / ABAC / ACL）
+
+三种权限管理方式的集成步骤单独记录，方便回溯。RBAC 是模块既有实现（未改动核心逻辑）；ABAC、ACL 为纯增量集成，共用演示资源 `sec_document`，判定依据互不相同，可对照体验：
+
+| 模型 | 判定依据 | 集成记录 | 演示接口 |
+| --- | --- | --- | --- |
+| RBAC | 用户→角色→权限码 | [docs/10-rbac-integration.md](docs/10-rbac-integration.md) | `/api/users`、`/api/method/**` |
+| ABAC | 主体/资源/环境属性 + 策略引擎 | [docs/11-abac-integration.md](docs/11-abac-integration.md) | `/api/abac/docs/{id}`、`/api/abac/decision` |
+| ACL | 对象授权条目（sec_acl_entry） | [docs/12-acl-integration.md](docs/12-acl-integration.md) | `/api/acl/docs/{id}`、`/api/acl/grant` |
+
+登录后 `GET /api/authz/models` 返回三模型对照总览。
+
 ## 启动
 
 在本模块目录执行：

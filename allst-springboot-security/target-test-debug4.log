@@ -1,0 +1,1233 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------< com.allst.springboot:allst-springboot-security >-----------
+[INFO] Building allst-springboot-security 0.0.1-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-clean-plugin:3.1.0:clean (default-clean) @ allst-springboot-security ---
+[INFO] Deleting D:\Idea2020Projects\allst-springboot\allst-springboot-security\target
+[INFO] 
+[INFO] --- maven-resources-plugin:3.2.0:resources (default-resources) @ allst-springboot-security ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 7 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ allst-springboot-security ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 118 source files to D:\Idea2020Projects\allst-springboot\allst-springboot-security\target\classes
+[INFO] 
+[INFO] --- maven-resources-plugin:3.2.0:testResources (default-testResources) @ allst-springboot-security ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory D:\Idea2020Projects\allst-springboot\allst-springboot-security\src\test\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ allst-springboot-security ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 9 source files to D:\Idea2020Projects\allst-springboot\allst-springboot-security\target\test-classes
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.22.2:test (default-test) @ allst-springboot-security ---
+[WARNING] file.encoding cannot be set as system property, use <argLine>-Dfile.encoding=...</argLine> instead
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.allst.springboot.security.AuthorizationModelsFlowTest
+22:41:22.801 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating CacheAwareContextLoaderDelegate from class [org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate]
+22:41:22.821 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating BootstrapContext using constructor [public org.springframework.test.context.support.DefaultBootstrapContext(java.lang.Class,org.springframework.test.context.CacheAwareContextLoaderDelegate)]
+22:41:22.898 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating TestContextBootstrapper for test class [com.allst.springboot.security.AuthorizationModelsFlowTest] from class [org.springframework.boot.test.context.SpringBootTestContextBootstrapper]
+22:41:22.920 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [com.allst.springboot.security.AuthorizationModelsFlowTest], using SpringBootContextLoader
+22:41:22.928 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Did not detect default resource location for test class [com.allst.springboot.security.AuthorizationModelsFlowTest]: class path resource [com/allst/springboot/security/AuthorizationModelsFlowTest-context.xml] does not exist
+22:41:22.929 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Did not detect default resource location for test class [com.allst.springboot.security.AuthorizationModelsFlowTest]: class path resource [com/allst/springboot/security/AuthorizationModelsFlowTestContext.groovy] does not exist
+22:41:22.930 [main] INFO org.springframework.test.context.support.AbstractContextLoader - Could not detect default resource locations for test class [com.allst.springboot.security.AuthorizationModelsFlowTest]: no resource found for suffixes {-context.xml, Context.groovy}.
+22:41:22.931 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.allst.springboot.security.AuthorizationModelsFlowTest]: AuthorizationModelsFlowTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:41:23.045 [main] DEBUG org.springframework.test.context.support.ActiveProfilesUtils - Could not find an 'annotation declaring class' for annotation type [org.springframework.test.context.ActiveProfiles] and class [com.allst.springboot.security.AuthorizationModelsFlowTest]
+22:41:23.190 [main] DEBUG org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider - Identified candidate component class: file [D:\Idea2020Projects\allst-springboot\allst-springboot-security\target\classes\com\allst\springboot\SecurityApplication.class]
+22:41:23.193 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.allst.springboot.SecurityApplication for test class com.allst.springboot.security.AuthorizationModelsFlowTest
+22:41:23.385 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - @TestExecutionListeners is not present for class [com.allst.springboot.security.AuthorizationModelsFlowTest]: using defaults.
+22:41:23.386 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Loaded default TestExecutionListener class names from location [META-INF/spring.factories]: [org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener, org.springframework.boot.test.mock.mockito.ResetMocksTestExecutionListener, org.springframework.boot.test.autoconfigure.restdocs.RestDocsTestExecutionListener, org.springframework.boot.test.autoconfigure.web.client.MockRestServiceServerResetTestExecutionListener, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcPrintOnlyOnFailureTestExecutionListener, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverTestExecutionListener, org.springframework.boot.test.autoconfigure.webservices.client.MockWebServiceServerTestExecutionListener, org.springframework.test.context.web.ServletTestExecutionListener, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener, org.springframework.test.context.event.ApplicationEventsTestExecutionListener, org.springframework.test.context.support.DependencyInjectionTestExecutionListener, org.springframework.test.context.support.DirtiesContextTestExecutionListener, org.springframework.test.context.transaction.TransactionalTestExecutionListener, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener, org.springframework.test.context.event.EventPublishingTestExecutionListener, org.springframework.security.test.context.support.WithSecurityContextTestExecutionListener, org.springframework.security.test.context.support.ReactorContextTestExecutionListener]
+22:41:23.429 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using TestExecutionListeners: [org.springframework.test.context.web.ServletTestExecutionListener@4b6e2263, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener@344f4dea, org.springframework.test.context.event.ApplicationEventsTestExecutionListener@1b7c473a, org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener@5e4bd84a, org.springframework.boot.test.autoconfigure.SpringBootDependencyInjectionTestExecutionListener@648c94da, org.springframework.test.context.support.DirtiesContextTestExecutionListener@2a62b5bc, org.springframework.test.context.transaction.TransactionalTestExecutionListener@53de625d, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener@535779e4, org.springframework.test.context.event.EventPublishingTestExecutionListener@53fd0d10, org.springframework.security.test.context.support.WithSecurityContextTestExecutionListener@6c0d9d86, org.springframework.security.test.context.support.ReactorContextTestExecutionListener@4ce1d6d0, org.springframework.boot.test.mock.mockito.ResetMocksTestExecutionListener@24111ef1, org.springframework.boot.test.autoconfigure.restdocs.RestDocsTestExecutionListener@1f3f02ee, org.springframework.boot.test.autoconfigure.web.client.MockRestServiceServerResetTestExecutionListener@1fde5d22, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcPrintOnlyOnFailureTestExecutionListener@5dcb4f5f, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverTestExecutionListener@71812481, org.springframework.boot.test.autoconfigure.webservices.client.MockWebServiceServerTestExecutionListener@16ce702d]
+22:41:23.462 [main] DEBUG org.springframework.test.context.support.AbstractDirtiesContextTestExecutionListener - Before test class: context [DefaultTestContext@16fdec90 testClass = AuthorizationModelsFlowTest, testInstance = [null], testMethod = [null], testException = [null], mergedContextConfiguration = [WebMergedContextConfiguration@1afdd473 testClass = AuthorizationModelsFlowTest, locations = '{}', classes = '{class com.allst.springboot.SecurityApplication}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{spring.datasource.url=jdbc:h2:mem:security-authz;DB_CLOSE_DELAY=-1;MODE=MySQL;DATABASE_TO_LOWER=TRUE;CASE_INSENSITIVE_IDENTIFIERS=TRUE, spring.datasource.driver-class-name=org.h2.Driver, spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.H2Dialect, spring.jpa.show-sql=true, logging.level.org.springframework.security.access=TRACE, org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true}', contextCustomizers = set[[ImportsContextCustomizer@40238dd0 key = [org.springframework.boot.test.autoconfigure.web.servlet.MockMvcAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebDriverAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.resource.servlet.OAuth2ResourceServerAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityFilterAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcSecurityConfiguration, org.springframework.boot.test.autoconfigure.web.reactive.WebTestClientAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@17f62e33, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2af004b, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@4be29ed9, org.springframework.boot.test.autoconfigure.actuate.metrics.MetricsExportContextCustomizerFactory$DisableMetricExportContextCustomizer@1c5920df, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@4b3fa0b3, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@2cb4893b, org.springframework.boot.test.context.SpringBootTestArgs@1, org.springframework.boot.test.context.SpringBootTestWebEnvironment@cb0ed20], resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.context.SpringBootContextLoader', parent = [null]], attributes = map['org.springframework.test.context.web.ServletTestExecutionListener.activateListener' -> true]], class annotated with @DirtiesContext [false] with mode [null].
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v2.6.5)
+
+2026-12-03 22:41:24.734  INFO 1728 --- [           main] c.a.s.s.AuthorizationModelsFlowTest      : Starting AuthorizationModelsFlowTest using Java 17.0.8 on DESKTOP-GFH008H with PID 1728 (started by Retur in D:\Idea2020Projects\allst-springboot\allst-springboot-security)
+2026-12-03 22:41:24.737  INFO 1728 --- [           main] c.a.s.s.AuthorizationModelsFlowTest      : The following 1 profile is active: "mysql"
+2026-12-03 22:41:26.954  INFO 1728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-03 22:41:26.958  INFO 1728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03 22:41:27.361  INFO 1728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 375 ms. Found 9 JPA repository interfaces.
+2026-12-03 22:41:27.373  INFO 1728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-03 22:41:27.376  INFO 1728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data LDAP repositories in DEFAULT mode.
+2026-12-03 22:41:27.445  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.LoginAuditRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.446  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.PasswordHistoryRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.448  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.RefreshTokenRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.458  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.SecAclEntryRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.459  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.SecDocumentRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.460  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.SecPermissionRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.461  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.SecRoleRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.462  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.SecUserRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.463  INFO 1728 --- [           main] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.allst.springboot.domain.repo.TokenBlacklistRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2026-12-03 22:41:27.463  INFO 1728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 84 ms. Found 0 LDAP repository interfaces.
+2026-12-03 22:41:29.095  INFO 1728 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'domainPermissionEvaluator' of type [com.allst.springboot.security.method.DomainPermissionEvaluator] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-03 22:41:29.381  INFO 1728 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'methodSecurityConfig' of type [com.allst.springboot.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$500e86e6] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-03 22:41:29.406 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : setHierarchy() - The following role hierarchy was set: ROLE_ADMIN > ROLE_AUDITOR
+ROLE_ADMIN > ROLE_USER
+2026-12-03 22:41:29.414 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : buildRolesReachableInOneStepMap() - From role ROLE_ADMIN one can reach role ROLE_AUDITOR in one step.
+2026-12-03 22:41:29.417 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : buildRolesReachableInOneStepMap() - From role ROLE_ADMIN one can reach role ROLE_USER in one step.
+2026-12-03 22:41:29.417 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : buildRolesReachableInOneOrMoreStepsMap() - From role ROLE_ADMIN one can reach [ROLE_USER, ROLE_AUDITOR] in one or more steps.
+2026-12-03 22:41:29.422  INFO 1728 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'roleHierarchy' of type [org.springframework.security.access.hierarchicalroles.RoleHierarchyImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-03 22:41:30.018  INFO 1728 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03 22:41:30.156  INFO 1728 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.7.Final
+2026-12-03 22:41:30.593  INFO 1728 --- [           main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-03 22:41:31.111  INFO 1728 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03 22:41:31.605  INFO 1728 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03 22:41:31.652  INFO 1728 --- [           main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+Hibernate: 
+    
+    create table sec_acl_entry (
+       id bigint generated by default as identity,
+        created_at timestamp,
+        object_id varchar(64) not null,
+        object_type varchar(32) not null,
+        permission varchar(32) not null,
+        principal_id varchar(64) not null,
+        principal_type varchar(8) not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_document (
+       id bigint generated by default as identity,
+        created_at timestamp,
+        owner varchar(64) not null,
+        sensitivity varchar(16) not null,
+        status varchar(16) not null,
+        title varchar(128) not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_login_audit (
+       id bigint generated by default as identity,
+        created_at timestamp not null,
+        ip varchar(64),
+        message varchar(128) not null,
+        success boolean not null,
+        user_agent varchar(256),
+        username varchar(64) not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_password_history (
+       id bigint generated by default as identity,
+        created_at timestamp not null,
+        password_hash varchar(100) not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_permission (
+       id bigint generated by default as identity,
+        code varchar(64) not null,
+        name varchar(64) not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_refresh_token (
+       id bigint generated by default as identity,
+        created_at timestamp not null,
+        expires_at timestamp not null,
+        jti varchar(64) not null,
+        revoked boolean not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_role (
+       id bigint generated by default as identity,
+        code varchar(64) not null,
+        name varchar(64) not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_role_permission (
+       role_id bigint not null,
+        permission_id bigint not null,
+        primary key (role_id, permission_id)
+    )
+Hibernate: 
+    
+    create table sec_token_blacklist (
+       jti varchar(64) not null,
+        expires_at timestamp not null,
+        primary key (jti)
+    )
+Hibernate: 
+    
+    create table sec_user (
+       id bigint generated by default as identity,
+        account_non_expired boolean not null,
+        account_non_locked boolean not null,
+        created_at timestamp,
+        display_name varchar(64) not null,
+        enabled boolean not null,
+        failed_attempts integer not null,
+        lock_until timestamp,
+        password varchar(100) not null,
+        password_changed_at timestamp,
+        phone varchar(20),
+        updated_at timestamp,
+        username varchar(64) not null,
+        primary key (id)
+    )
+Hibernate: 
+    
+    create table sec_user_role (
+       user_id bigint not null,
+        role_id bigint not null,
+        primary key (user_id, role_id)
+    )
+Hibernate: 
+    
+    alter table sec_acl_entry 
+       drop constraint if exists uk_acl_entry
+Hibernate: 
+    
+    alter table sec_acl_entry 
+       add constraint uk_acl_entry unique (object_type, object_id, principal_type, principal_id, permission)
+Hibernate: 
+    
+    alter table sec_permission 
+       drop constraint if exists UK_eokfw9ti3d790vn14weeuwnb6
+Hibernate: 
+    
+    alter table sec_permission 
+       add constraint UK_eokfw9ti3d790vn14weeuwnb6 unique (code)
+Hibernate: 
+    
+    alter table sec_refresh_token 
+       drop constraint if exists UK_ihsvg59t4lj5ve60wgofu5l2j
+Hibernate: 
+    
+    alter table sec_refresh_token 
+       add constraint UK_ihsvg59t4lj5ve60wgofu5l2j unique (jti)
+Hibernate: 
+    
+    alter table sec_role 
+       drop constraint if exists UK_ln5t4vpgitajh436mnmf60oxm
+Hibernate: 
+    
+    alter table sec_role 
+       add constraint UK_ln5t4vpgitajh436mnmf60oxm unique (code)
+Hibernate: 
+    
+    alter table sec_user 
+       drop constraint if exists UK_fh3s3kr7elpmva9kwsuhmlolm
+Hibernate: 
+    
+    alter table sec_user 
+       add constraint UK_fh3s3kr7elpmva9kwsuhmlolm unique (phone)
+Hibernate: 
+    
+    alter table sec_user 
+       drop constraint if exists UK_5ctbdrlf3eismye20vsdtk8w8
+Hibernate: 
+    
+    alter table sec_user 
+       add constraint UK_5ctbdrlf3eismye20vsdtk8w8 unique (username)
+Hibernate: 
+    
+    alter table sec_role_permission 
+       add constraint FKpin61ltb1uniw17shihq1cove 
+       foreign key (permission_id) 
+       references sec_permission
+Hibernate: 
+    
+    alter table sec_role_permission 
+       add constraint FK2btquksd4tgtj9a8pn6qyeubl 
+       foreign key (role_id) 
+       references sec_role
+Hibernate: 
+    
+    alter table sec_user_role 
+       add constraint FKfowkd8vw5qarh8b8y9noaf4et 
+       foreign key (role_id) 
+       references sec_role
+Hibernate: 
+    
+    alter table sec_user_role 
+       add constraint FK835bbyiy6majrolcov7bp0yo0 
+       foreign key (user_id) 
+       references sec_user
+2026-12-03 22:41:33.950  INFO 1728 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-03 22:41:33.971  INFO 1728 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03 22:41:36.558 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("@abac.canWrite(authentication, #id)") found on specific method: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.abac.AbacDemoService.write(java.lang.Long)
+2026-12-03 22:41:36.594 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.abac.AbacDemoService; public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.abac.AbacDemoService.write(java.lang.Long)]] with attributes [[authorize: '@abac.canWrite(authentication, #id)', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:36.630 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Validated configuration attributes
+2026-12-03 22:41:36.632 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("@abac.canRead(authentication, #id)") found on specific method: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.abac.AbacDemoService.read(java.lang.Long)
+2026-12-03 22:41:36.633 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.abac.AbacDemoService; public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.abac.AbacDemoService.read(java.lang.Long)]] with attributes [[authorize: '@abac.canRead(authentication, #id)', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:36.677 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasPermission(#id, \'document\', \'write\')") found on specific method: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.write(java.lang.Long)
+2026-12-03 22:41:36.680 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.acl.AclDemoService; public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.write(java.lang.Long)]] with attributes [[authorize: 'hasPermission(#id, 'document', 'write')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:36.681 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasPermission(#id, \'document\', \'read\')") found on specific method: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long)
+2026-12-03 22:41:36.682 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.acl.AclDemoService; public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long)]] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:36.691 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasRole(\'ADMIN\')") found on specific method: public com.allst.springboot.domain.entity.SecAclEntry com.allst.springboot.security.acl.AclService.grant(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+2026-12-03 22:41:36.692 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.acl.AclService; public com.allst.springboot.domain.entity.SecAclEntry com.allst.springboot.security.acl.AclService.grant(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:36.694 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasRole(\'ADMIN\')") found on specific method: public java.util.List com.allst.springboot.security.acl.AclService.listEntries(java.lang.String,java.lang.String)
+2026-12-03 22:41:36.694 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.acl.AclService; public java.util.List com.allst.springboot.security.acl.AclService.listEntries(java.lang.String,java.lang.String)]] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:36.695 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasRole(\'ADMIN\')") found on specific method: public void com.allst.springboot.security.acl.AclService.revoke(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+2026-12-03 22:41:36.695 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.acl.AclService; public void com.allst.springboot.security.acl.AclService.revoke(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.034 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasAuthority(\'user:read\')") found on specific method: public java.lang.String com.allst.springboot.security.method.MethodDemoService.readUsers()
+2026-12-03 22:41:37.034 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.lang.String com.allst.springboot.security.method.MethodDemoService.readUsers()]] with attributes [[authorize: 'hasAuthority('user:read')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.035 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasPermission(#userId, \'user\', \'read\')") found on specific method: public java.lang.String com.allst.springboot.security.method.MethodDemoService.readUser(java.lang.Long)
+2026-12-03 22:41:37.036 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.lang.String com.allst.springboot.security.method.MethodDemoService.readUser(java.lang.Long)]] with attributes [[authorize: 'hasPermission(#userId, 'user', 'read')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.036 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PostAuthorize("returnObject == authentication.name or hasRole(\'ADMIN\')") found on specific method: public java.lang.String com.allst.springboot.security.method.MethodDemoService.ownerName(java.lang.String)
+2026-12-03 22:41:37.042 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.lang.String com.allst.springboot.security.method.MethodDemoService.ownerName(java.lang.String)]] with attributes [[authorize: 'permitAll', filter: 'null', filterTarget: 'null'], [authorize: 'returnObject == authentication.name or hasRole('ADMIN')', filter: 'null']]
+2026-12-03 22:41:37.043 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasRole(\'ADMIN\')") found on specific method: public java.lang.String com.allst.springboot.security.method.MethodDemoService.adminOnly()
+2026-12-03 22:41:37.043 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.lang.String com.allst.springboot.security.method.MethodDemoService.adminOnly()]] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.044 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreFilter(filterTarget="", value="filterObject == authentication.name or hasRole(\'ADMIN\')") found on specific method: public java.util.List com.allst.springboot.security.method.MethodDemoService.filterNames(java.util.List)
+2026-12-03 22:41:37.044 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.util.List com.allst.springboot.security.method.MethodDemoService.filterNames(java.util.List)]] with attributes [[authorize: 'permitAll', filter: 'filterObject == authentication.name or hasRole('ADMIN')', filterTarget: '']]
+2026-12-03 22:41:37.046 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.lang.String com.allst.springboot.security.method.MethodDemoService.jsr250User()]] with attributes [ROLE_USER]
+2026-12-03 22:41:37.047 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.method.MethodDemoService; public java.lang.String com.allst.springboot.security.method.MethodDemoService.securedAuditor()]] with attributes [ROLE_AUDITOR]
+2026-12-03 22:41:37.070 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasAuthority(\'user:read\')") found on specific method: public java.util.List com.allst.springboot.security.rbac.UserAdminService.list()
+2026-12-03 22:41:37.071 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.rbac.UserAdminService; public java.util.List com.allst.springboot.security.rbac.UserAdminService.list()]] with attributes [[authorize: 'hasAuthority('user:read')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.072 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasAuthority(\'user:write\')") found on specific method: public com.allst.springboot.web.dto.UserView com.allst.springboot.security.rbac.UserAdminService.create(com.allst.springboot.web.dto.UserCreateRequest)
+2026-12-03 22:41:37.074 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.rbac.UserAdminService; public com.allst.springboot.web.dto.UserView com.allst.springboot.security.rbac.UserAdminService.create(com.allst.springboot.web.dto.UserCreateRequest)]] with attributes [[authorize: 'hasAuthority('user:write')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.075 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasAuthority(\'user:write\')") found on specific method: public com.allst.springboot.web.dto.UserView com.allst.springboot.security.rbac.UserAdminService.setEnabled(java.lang.Long,boolean)
+2026-12-03 22:41:37.079 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.rbac.UserAdminService; public com.allst.springboot.web.dto.UserView com.allst.springboot.security.rbac.UserAdminService.setEnabled(java.lang.Long,boolean)]] with attributes [[authorize: 'hasAuthority('user:write')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.080 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasAuthority(\'user:write\')") found on specific method: public void com.allst.springboot.security.rbac.UserAdminService.resetPassword(java.lang.Long,java.lang.String)
+2026-12-03 22:41:37.083 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.security.rbac.UserAdminService; public void com.allst.springboot.security.rbac.UserAdminService.resetPassword(java.lang.Long,java.lang.String)]] with attributes [[authorize: 'hasAuthority('user:write')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:37.257 DEBUG 1728 --- [           main] .PrePostAnnotationSecurityMetadataSource : @org.springframework.security.access.prepost.PreAuthorize("hasAuthority(\'audit:read\')") found on specific method: public com.allst.springboot.common.api.ApiResult com.allst.springboot.web.AuditController.logins()
+2026-12-03 22:41:37.258 DEBUG 1728 --- [           main] m.DelegatingMethodSecurityMetadataSource : Caching method [CacheKey[com.allst.springboot.web.AuditController; public com.allst.springboot.common.api.ApiResult com.allst.springboot.web.AuditController.logins()]] with attributes [[authorize: 'hasAuthority('audit:read')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:40.731  INFO 1728 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/api/**']
+2026-12-03 22:41:40.902  INFO 1728 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/basic/**']
+2026-12-03 22:41:41.051  INFO 1728 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/session/**']
+2026-12-03 22:41:41.062  INFO 1728 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/**']
+2026-12-03 22:41:44.984  INFO 1728 --- [           main] o.s.l.c.support.AbstractContextSource    : Property 'userDn' not set - anonymous context will be used for read-write operations
+2026-12-03 22:41:45.443  INFO 1728 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03 22:41:45.444  INFO 1728 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03 22:41:45.448  INFO 1728 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2026-12-03 22:41:45.772  INFO 1728 --- [           main] c.a.s.s.AuthorizationModelsFlowTest      : Started AuthorizationModelsFlowTest in 22.148 seconds (JVM running for 24.704)
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_document secdocumen0_
+Hibernate: 
+    delete 
+    from
+        sec_refresh_token 
+    where
+        expires_at<?
+Hibernate: 
+    delete 
+    from
+        sec_token_blacklist 
+    where
+        expires_at<?
+Hibernate: 
+    insert 
+    into
+        sec_document
+        (id, created_at, owner, sensitivity, status, title) 
+    values
+        (default, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_document
+        (id, created_at, owner, sensitivity, status, title) 
+    values
+        (default, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_document
+        (id, created_at, owner, sensitivity, status, title) 
+    values
+        (default, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_document
+        (id, created_at, owner, sensitivity, status, title) 
+    values
+        (default, ?, ?, ?, ?, ?)
+2026-12-03 22:41:46.240  INFO 1728 --- [           main] c.a.s.b.AuthorizationDemoDataInitializer : ABAC/ACL 演示文档已就绪：4 篇，属主与敏感度见 sec_document
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_acl_entry secaclentr0_
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+2026-12-03 22:41:46.276  INFO 1728 --- [           main] c.a.s.b.AuthorizationDemoDataInitializer : ACL 演示条目已就绪：6 条，见 sec_acl_entry
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_user secuser0_
+Hibernate: 
+    insert 
+    into
+        sec_permission
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_permission
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_permission
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_permission
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_permission
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role
+        (id, code, name) 
+    values
+        (default, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_user
+        (id, account_non_expired, account_non_locked, created_at, display_name, enabled, failed_attempts, lock_until, password, password_changed_at, phone, updated_at, username) 
+    values
+        (default, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_user
+        (id, account_non_expired, account_non_locked, created_at, display_name, enabled, failed_attempts, lock_until, password, password_changed_at, phone, updated_at, username) 
+    values
+        (default, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_user
+        (id, account_non_expired, account_non_locked, created_at, display_name, enabled, failed_attempts, lock_until, password, password_changed_at, phone, updated_at, username) 
+    values
+        (default, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-12-03 22:41:46.814  INFO 1728 --- [           main] c.a.s.bootstrap.SecurityDataInitializer  : 示例账号已就绪：admin / Manage@123，alice / Reader@123，auditor / Audit@123
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_role_permission
+        (role_id, permission_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_user_role
+        (user_id, role_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_user_role
+        (user_id, role_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        sec_user_role
+        (user_id, role_id) 
+    values
+        (?, ?)
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+Hibernate: 
+    insert 
+    into
+        sec_refresh_token
+        (id, created_at, expires_at, jti, revoked, user_id) 
+    values
+        (default, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+Hibernate: 
+    insert 
+    into
+        sec_refresh_token
+        (id, created_at, expires_at, jti, revoked, user_id) 
+    values
+        (default, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:50.660 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@d8961f1d, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_AUDITOR, audit:read, user:read]] before authorizing
+2026-12-03 22:41:50.660 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long); target is of class [com.allst.springboot.security.acl.AclDemoService] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']]
+Hibernate: 
+    select
+        secaclentr0_.id as id1_0_,
+        secaclentr0_.created_at as created_2_0_,
+        secaclentr0_.object_id as object_i3_0_,
+        secaclentr0_.object_type as object_t4_0_,
+        secaclentr0_.permission as permissi5_0_,
+        secaclentr0_.principal_id as principa6_0_,
+        secaclentr0_.principal_type as principa7_0_ 
+    from
+        sec_acl_entry secaclentr0_ 
+    where
+        secaclentr0_.object_type=? 
+        and secaclentr0_.object_id=?
+2026-12-03 22:41:50.764 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Failed to authorize ReflectiveMethodInvocation: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long); target is of class [com.allst.springboot.security.acl.AclDemoService] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']] using AffirmativeBased [DecisionVoters=[org.springframework.security.access.prepost.PreInvocationAuthorizationAdviceVoter@5c4e86e7, org.springframework.security.access.annotation.Jsr250Voter@48a2fb11, org.springframework.security.access.vote.RoleVoter@5fc82de5, org.springframework.security.access.vote.AuthenticatedVoter@65208c91], AllowIfAllAbstainDecisions=false]
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:50.913 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@d8961f1d, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_AUDITOR, user:read, audit:read]] before authorizing
+2026-12-03 22:41:50.918 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public com.allst.springboot.domain.entity.SecAclEntry com.allst.springboot.security.acl.AclService.grant(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:50.920 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : getReachableGrantedAuthorities() - From the roles [ROLE_AUDITOR, user:read, audit:read] one can reach [audit:read, user:read, ROLE_AUDITOR] in zero or more steps.
+2026-12-03 22:41:50.921 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Failed to authorize ReflectiveMethodInvocation: public com.allst.springboot.domain.entity.SecAclEntry com.allst.springboot.security.acl.AclService.grant(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']] using AffirmativeBased [DecisionVoters=[org.springframework.security.access.prepost.PreInvocationAuthorizationAdviceVoter@5c4e86e7, org.springframework.security.access.annotation.Jsr250Voter@48a2fb11, org.springframework.security.access.vote.RoleVoter@5fc82de5, org.springframework.security.access.vote.AuthenticatedVoter@65208c91], AllowIfAllAbstainDecisions=false]
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:50.997 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@586036e, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN, user:write, session:read, profile:write, audit:read, user:read]] before authorizing
+2026-12-03 22:41:50.998 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public com.allst.springboot.domain.entity.SecAclEntry com.allst.springboot.security.acl.AclService.grant(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:50.999 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : getReachableGrantedAuthorities() - From the roles [ROLE_ADMIN, user:write, session:read, profile:write, audit:read, user:read] one can reach [profile:write, audit:read, session:read, ROLE_USER, user:write, user:read, ROLE_ADMIN, ROLE_AUDITOR] in zero or more steps.
+2026-12-03 22:41:50.999 DEBUG 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorized ReflectiveMethodInvocation: public com.allst.springboot.domain.entity.SecAclEntry com.allst.springboot.security.acl.AclService.grant(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:51.000 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not switch RunAs authentication since RunAsManager returned null
+Hibernate: 
+    select
+        secuser0_.id as col_0_0_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=? limit ?
+Hibernate: 
+    select
+        secaclentr0_.id as col_0_0_ 
+    from
+        sec_acl_entry secaclentr0_ 
+    where
+        secaclentr0_.object_type=? 
+        and secaclentr0_.object_id=? 
+        and secaclentr0_.principal_type=? 
+        and secaclentr0_.principal_id=? 
+        and secaclentr0_.permission=? limit ?
+Hibernate: 
+    insert 
+    into
+        sec_acl_entry
+        (id, created_at, object_id, object_type, permission, principal_id, principal_type) 
+    values
+        (default, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:51.074 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@d8961f1d, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_AUDITOR, audit:read, user:read]] before authorizing
+2026-12-03 22:41:51.075 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long); target is of class [com.allst.springboot.security.acl.AclDemoService] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']]
+Hibernate: 
+    select
+        secaclentr0_.id as id1_0_,
+        secaclentr0_.created_at as created_2_0_,
+        secaclentr0_.object_id as object_i3_0_,
+        secaclentr0_.object_type as object_t4_0_,
+        secaclentr0_.permission as permissi5_0_,
+        secaclentr0_.principal_id as principa6_0_,
+        secaclentr0_.principal_type as principa7_0_ 
+    from
+        sec_acl_entry secaclentr0_ 
+    where
+        secaclentr0_.object_type=? 
+        and secaclentr0_.object_id=?
+2026-12-03 22:41:51.082 DEBUG 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorized ReflectiveMethodInvocation: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long); target is of class [com.allst.springboot.security.acl.AclDemoService] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:51.082 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not switch RunAs authentication since RunAsManager returned null
+Hibernate: 
+    select
+        secdocumen0_.id as id1_1_0_,
+        secdocumen0_.created_at as created_2_1_0_,
+        secdocumen0_.owner as owner3_1_0_,
+        secdocumen0_.sensitivity as sensitiv4_1_0_,
+        secdocumen0_.status as status5_1_0_,
+        secdocumen0_.title as title6_1_0_ 
+    from
+        sec_document secdocumen0_ 
+    where
+        secdocumen0_.id=?
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:51.232 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@586036e, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN, session:read, user:write, user:read, audit:read, profile:write]] before authorizing
+2026-12-03 22:41:51.233 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public java.util.List com.allst.springboot.security.acl.AclService.listEntries(java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:51.234 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : getReachableGrantedAuthorities() - From the roles [ROLE_ADMIN, session:read, user:write, user:read, audit:read, profile:write] one can reach [audit:read, profile:write, session:read, ROLE_USER, user:write, user:read, ROLE_ADMIN, ROLE_AUDITOR] in zero or more steps.
+2026-12-03 22:41:51.238 DEBUG 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorized ReflectiveMethodInvocation: public java.util.List com.allst.springboot.security.acl.AclService.listEntries(java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:51.239 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not switch RunAs authentication since RunAsManager returned null
+Hibernate: 
+    select
+        secaclentr0_.id as id1_0_,
+        secaclentr0_.created_at as created_2_0_,
+        secaclentr0_.object_id as object_i3_0_,
+        secaclentr0_.object_type as object_t4_0_,
+        secaclentr0_.permission as permissi5_0_,
+        secaclentr0_.principal_id as principa6_0_,
+        secaclentr0_.principal_type as principa7_0_ 
+    from
+        sec_acl_entry secaclentr0_ 
+    where
+        secaclentr0_.object_type=? 
+        and secaclentr0_.object_id=?
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:51.510 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@586036e, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN, audit:read, user:write, user:read, session:read, profile:write]] before authorizing
+2026-12-03 22:41:51.510 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public void com.allst.springboot.security.acl.AclService.revoke(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:51.511 DEBUG 1728 --- [           main] o.s.s.a.h.RoleHierarchyImpl              : getReachableGrantedAuthorities() - From the roles [ROLE_ADMIN, audit:read, user:write, user:read, session:read, profile:write] one can reach [audit:read, profile:write, session:read, ROLE_USER, user:write, user:read, ROLE_ADMIN, ROLE_AUDITOR] in zero or more steps.
+2026-12-03 22:41:51.511 DEBUG 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorized ReflectiveMethodInvocation: public void com.allst.springboot.security.acl.AclService.revoke(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String); target is of class [com.allst.springboot.security.acl.AclService] with attributes [[authorize: 'hasRole('ADMIN')', filter: 'null', filterTarget: 'null']]
+2026-12-03 22:41:51.511 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not switch RunAs authentication since RunAsManager returned null
+Hibernate: 
+    select
+        secuser0_.id as col_0_0_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=? limit ?
+Hibernate: 
+    select
+        secaclentr0_.id as id1_0_,
+        secaclentr0_.created_at as created_2_0_,
+        secaclentr0_.object_id as object_i3_0_,
+        secaclentr0_.object_type as object_t4_0_,
+        secaclentr0_.permission as permissi5_0_,
+        secaclentr0_.principal_id as principa6_0_,
+        secaclentr0_.principal_type as principa7_0_ 
+    from
+        sec_acl_entry secaclentr0_ 
+    where
+        secaclentr0_.object_type=? 
+        and secaclentr0_.object_id=? 
+        and secaclentr0_.principal_type=? 
+        and secaclentr0_.principal_id=? 
+        and secaclentr0_.permission=?
+Hibernate: 
+    delete 
+    from
+        sec_acl_entry 
+    where
+        id=?
+Hibernate: 
+    select
+        count(*) as col_0_0_ 
+    from
+        sec_token_blacklist tokenblack0_ 
+    where
+        tokenblack0_.jti=?
+Hibernate: 
+    select
+        secuser0_.id as id1_9_,
+        secuser0_.account_non_expired as account_2_9_,
+        secuser0_.account_non_locked as account_3_9_,
+        secuser0_.created_at as created_4_9_,
+        secuser0_.display_name as display_5_9_,
+        secuser0_.enabled as enabled6_9_,
+        secuser0_.failed_attempts as failed_a7_9_,
+        secuser0_.lock_until as lock_unt8_9_,
+        secuser0_.password as password9_9_,
+        secuser0_.password_changed_at as passwor10_9_,
+        secuser0_.phone as phone11_9_,
+        secuser0_.updated_at as updated12_9_,
+        secuser0_.username as usernam13_9_ 
+    from
+        sec_user secuser0_ 
+    where
+        secuser0_.username=?
+Hibernate: 
+    select
+        roles0_.user_id as user_id1_10_0_,
+        roles0_.role_id as role_id2_10_0_,
+        secrole1_.id as id1_6_1_,
+        secrole1_.code as code2_6_1_,
+        secrole1_.name as name3_6_1_ 
+    from
+        sec_user_role roles0_ 
+    inner join
+        sec_role secrole1_ 
+            on roles0_.role_id=secrole1_.id 
+    where
+        roles0_.user_id=?
+Hibernate: 
+    select
+        permission0_.role_id as role_id1_7_0_,
+        permission0_.permission_id as permissi2_7_0_,
+        secpermiss1_.id as id1_4_1_,
+        secpermiss1_.code as code2_4_1_,
+        secpermiss1_.name as name3_4_1_ 
+    from
+        sec_role_permission permission0_ 
+    inner join
+        sec_permission secpermiss1_ 
+            on permission0_.permission_id=secpermiss1_.id 
+    where
+        permission0_.role_id=?
+2026-12-03 22:41:51.576 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Did not re-authenticate UsernamePasswordAuthenticationToken [Principal=com.allst.springboot.security.user.SecurityUser@d8961f1d, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_AUDITOR, user:read, audit:read]] before authorizing
+2026-12-03 22:41:51.576 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Authorizing ReflectiveMethodInvocation: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long); target is of class [com.allst.springboot.security.acl.AclDemoService] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']]
+Hibernate: 
+    select
+        secaclentr0_.id as id1_0_,
+        secaclentr0_.created_at as created_2_0_,
+        secaclentr0_.object_id as object_i3_0_,
+        secaclentr0_.object_type as object_t4_0_,
+        secaclentr0_.permission as permissi5_0_,
+        secaclentr0_.principal_id as principa6_0_,
+        secaclentr0_.principal_type as principa7_0_ 
+    from
+        sec_acl_entry secaclentr0_ 
+    where
+        secaclentr0_.object_type=? 
+        and secaclentr0_.object_id=?
+2026-12-03 22:41:51.580 TRACE 1728 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Failed to authorize ReflectiveMethodInvocation: public com.allst.springboot.web.dto.DocumentView com.allst.springboot.security.acl.AclDemoService.read(java.lang.Long); target is of class [com.allst.springboot.security.acl.AclDemoService] with attributes [[authorize: 'hasPermission(#id, 'document', 'read')', filter: 'null', filterTarget: 'null']] using AffirmativeBased [DecisionVoters=[org.springframework.security.access.prepost.PreInvocationAuthorizationAdviceVoter@5c4e86e7, org.springframework.security.access.annotation.Jsr250Voter@48a2fb11, org.springframework.security.access.vote.RoleVoter@5fc82de5, org.springframework.security.access.vote.AuthenticatedVoter@65208c91], AllowIfAllAbstainDecisions=false]
+2026-12-03 22:41:51.660  INFO 1728 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03 22:41:51.672  INFO 1728 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03 22:41:51.709  INFO 1728 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.063 s - in com.allst.springboot.security.AuthorizationModelsFlowTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:04 min
+[INFO] Finished at: 2026-12-03T22:41:52+08:00
+[INFO] ------------------------------------------------------------------------

@@ -86,3 +86,30 @@ CREATE TABLE IF NOT EXISTS sec_login_audit (
     PRIMARY KEY (id),
     KEY idx_login_audit_time (created_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- ABAC / ACL 演示资源。ABAC 按属性判定，ACL 按对象标识判定，共用这份数据。
+-- 见 docs/11-abac-integration.md、docs/12-acl-integration.md。
+CREATE TABLE IF NOT EXISTS sec_document (
+    id          BIGINT       NOT NULL AUTO_INCREMENT,
+    title       VARCHAR(128) NOT NULL,
+    owner       VARCHAR(64)  NOT NULL,
+    status      VARCHAR(16)  NOT NULL,
+    sensitivity VARCHAR(16)  NOT NULL,
+    created_at  DATETIME(6)  NULL,
+    PRIMARY KEY (id),
+    KEY idx_sec_document_owner (owner)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- ACL 条目：主体(user/role) × 对象(object_type+object_id) × 操作(permission)。
+CREATE TABLE IF NOT EXISTS sec_acl_entry (
+    id             BIGINT      NOT NULL AUTO_INCREMENT,
+    object_type    VARCHAR(32) NOT NULL,
+    object_id      VARCHAR(64) NOT NULL,
+    principal_type VARCHAR(8)  NOT NULL,
+    principal_id   VARCHAR(64) NOT NULL,
+    permission     VARCHAR(32) NOT NULL,
+    created_at     DATETIME(6) NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY uk_acl_entry (object_type, object_id, principal_type, principal_id, permission),
+    KEY idx_acl_object (object_type, object_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

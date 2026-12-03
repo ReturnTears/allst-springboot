@@ -232,6 +232,9 @@ public class WebSecurityConfig {
                 .antMatchers("/api/audit/**").hasAuthority("audit:read")
                 // 方法演示接口只要求「已登录」。管理员还是审计员，交给方法上的注解区分。
                 .antMatchers("/api/method/**").authenticated()
+                // ABAC / ACL / 三模型总览演示接口同样只要求「已登录」，细粒度在方法注解与策略引擎里。
+                // 见 docs/10-rbac-integration.md、11-abac-integration.md、12-acl-integration.md。
+                .antMatchers("/api/abac/**", "/api/acl/**", "/api/authz/**").authenticated()
                 // 上面没点名的 /api/**，例如 /api/auth/me、/api/password/change，只要登录过就能进。
                 .anyRequest().authenticated();
         // 放在用户名口令过滤器的位置之前。API 链没有启用表单登录，这个位置只是用来固定顺序。
