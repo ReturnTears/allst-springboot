@@ -14,6 +14,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="allst-springboot-doc" />
+        <module name="allst-springboot-batch" />
         <module name="allst-springboot-demo" />
         <module name="allst-springboot-minio" />
         <module name="allst-springboot-satoken" />
@@ -119,6 +120,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="allst-springboot-advs" options="-parameters" />
       <module name="allst-springboot-basic" options="-parameters" />
+      <module name="allst-springboot-batch" options="-parameters" />
       <module name="allst-springboot-canal" options="" />
       <module name="allst-springboot-demo" options="-parameters" />
       <module name="allst-springboot-dfs" options="-parameters" />

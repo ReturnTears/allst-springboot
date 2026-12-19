@@ -132,7 +132,7 @@ public class CollectorShowcase {
                         Function.identity(),
                         BinaryOperator.maxBy(Comparator.comparing(Order::getCreatedAt)),
                         LinkedHashMap::new))
-                .values().stream().collect(Collectors.toList());
+                .values().stream().collect(Collectors.toUnmodifiableList());
     }
 
     /**

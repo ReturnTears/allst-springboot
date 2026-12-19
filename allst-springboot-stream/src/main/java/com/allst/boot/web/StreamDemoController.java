@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 
@@ -50,6 +51,7 @@ public class StreamDemoController {
         List<java.util.function.Predicate<Order>> conditions = new java.util.ArrayList<>();
         if (city != null && !city.isBlank()) {
             conditions.add(predicates.inCity(city));
+            conditions.add(predicates.lastSevenDay(LocalDateTime.now()));
         }
         conditions.add(predicates.amountAtLeast(minAmount));
         return predicates.filter(Orders.sample(), conditions);

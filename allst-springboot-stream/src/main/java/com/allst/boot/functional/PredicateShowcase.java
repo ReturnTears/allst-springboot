@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
+import java.util.Objects;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
@@ -50,6 +51,14 @@ public class PredicateShowcase {
         return order -> order.getCreatedAt() != null
                 && !order.getCreatedAt().isBefore(from)
                 && !order.getCreatedAt().isAfter(to);
+    }
+
+    /**
+     * 加一个「近 7 天创建」的条件,注意边界含不含。
+     */
+    public Predicate<Order> lastSevenDay(LocalDateTime curr) {
+        curr = Objects.isNull(curr) ? LocalDateTime.now() : curr;
+        return createdBetween(curr.minusDays(7), curr);
     }
 
     /**

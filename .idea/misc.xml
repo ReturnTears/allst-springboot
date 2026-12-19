@@ -22,6 +22,7 @@
         <option value="$PROJECT_DIR$/allst-springboot-netty/pom.xml" />
         <option value="$PROJECT_DIR$/allst-springboot-dm/pom.xml" />
         <option value="$PROJECT_DIR$/allst-springboot-stream/pom.xml" />
+        <option value="$PROJECT_DIR$/allst-springboot-batch/pom.xml" />
       </list>
     </option>
   </component>

@@ -97,7 +97,7 @@ public class BatchTemplate {
             try {
                 converted.add(converter.apply(item));
             } catch (RuntimeException ex) {
-                errors.add(String.valueOf(item) + ": " + ex.getMessage());
+                errors.add(item + ": " + ex.getMessage());
             }
         }
 

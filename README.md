@@ -29,4 +29,12 @@ MockMvc在log模块下测试成功， 在basic模块下测试失败， todo待�
 
 自定义Starter
 
+
+添加压缩包命令：
+Compress-Archive `
+  -Path "D:\Idea2020Projects\allst-springboot\pom.xml",
+        "D:\Idea2020Projects\allst-springboot\allst-springboot-security",
+        "D:\Idea2020Projects\allst-springboot\allst-springboot-satoken" `
+  -DestinationPath "$env:TEMP\allst-security-satoken.zip"
+
 ```
